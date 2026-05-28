@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/lost-found/static/js/main.d70afc68.js",
+    "index.html": "/lost-found/index.html",
+    "main.d70afc68.js.map": "/lost-found/static/js/main.d70afc68.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.d70afc68.js"
+  ]
+}
